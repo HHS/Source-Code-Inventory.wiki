@@ -15,7 +15,7 @@
 * [[DIDSR]]
 * [[FDA]]
 * [[AHRQ]]
-* [[HHSDigitialMediaAPIPlatform]]
+* [[HHSDigitalMediaAPIPlatform]]
 * [[CDC Public Health Informatics Lab]]
 * [[NHANES]]
 * [[Brain Imaging and Modeling Lab]]
